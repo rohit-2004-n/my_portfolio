@@ -28,7 +28,7 @@ function Contact() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/contact',
+        'https://my-portfolio-backend-wv3g.onrender.com/api/contact',
         {
           method: 'POST',
           headers: {
