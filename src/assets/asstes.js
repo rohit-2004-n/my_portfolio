@@ -49,14 +49,14 @@ export const projectData = [
     description: 'A smart loan aggregation and management platform built using HTML, CSS and JavaScript with Hostinger Website Builder.',
     image: '/images/onesales1.png',
     tech: ['HTML', 'CSS', 'JavaScript', 'Hostinger'],
-    liveLink: 'https://your-onesales1-link.com'
+    liveLink: 'https://www.onesales1.in/'
   },
   {
     title: 'Personal Portfolio',
     description: 'A responsive developer portfolio built with React, Express.js, MongoDB and Mongoose.',
     image: '/images/portfolio.png',
     tech: ['React', 'Express.js', 'MongoDB', 'Mongoose'],
-    liveLink: 'https://your-portfolio-link.com'
+    liveLink: 'https://rohit-nevarekar.vercel.app/'
   }
 ]
 
