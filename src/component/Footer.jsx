@@ -23,17 +23,28 @@ function Footer() {
 
 
 
-  {/* LinkedIn */}
-  <a  onClick={(e) => {
-    e.preventDefault();
-    alert("LinkedIn profile coming soon! Stay connected.");
-  }}
-     className="text-teal-800 hover:text-teal-900 transition">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-      viewBox="0 0 24 24" fill="currentColor">
-      <path d="M20.45 2H3.55C2.7 2 2 2.7 2 3.55v16.9c0 .85.7 1.55 1.55 1.55h16.9c.85 0 1.55-.7 1.55-1.55V3.55c0-.85-.7-1.55-1.55-1.55ZM8 19H5V9h3v10ZM6.5 7.7A1.75 1.75 0 1 1 6.5 4.2a1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-4.9c0-1.2 0-2.7-1.65-2.7s-1.9 1.3-1.9 2.6V19h-3V9h2.9v1.4h.1c.4-.8 1.4-1.7 2.9-1.7 3.1 0 3.7 2 3.7 4.6V19Z"/>
-    </svg>
-  </a>
+<a
+  href="https://www.linkedin.com/in/rohit-nevarekar-3225352a4/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-teal-800 hover:text-teal-900 transition"
+  aria-label="LinkedIn Profile"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+  >
+    <path d="M20.45 2H3.55C2.7 2 2 2.7 2 3.55v16.9c0 .85.7 1.55 1.55 1.55h16.9c.85 0 1.55-.7 1.55-1.55V3.55c0-.85-.7-1.55-1.55-1.55ZM8 19H5V9h3v10ZM6.5 7.7A1.75 1.75 0 1 1 6.5 4.2a1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-4.9c0-1.2 0-2.7-1.65-2.7s-1.9 1.3-1.9 2.6V19h-3V9h2.9v1.4h.1c.4-.8 1.4-1.7 2.9-1.7 3.1 0 3.7 2 3.7 4.6V19Z" />
+  </svg>
+</a>
+
+
+
+
+
             </div> 
             <div className='text-zinc-900  text-sm'> @2026 Rohit Nevarekar  all rights reserved</div>
         </div>
